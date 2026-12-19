@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <item name="accept_slider" type="id"/>
-    <item name="btn_accept" type="id"/>
-    <item name="btn_decline" type="id"/>
-    <item name="swipe_accept" type="id"/>
-    <string name="app_name">Ride Simulator</string>
-    <style name="Theme.RideSimulator" parent="android:Theme.Material.Light.NoActionBar"/>
-</resources>
