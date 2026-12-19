@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RidePilot</string>
+    <string name="app_tagline">आपका स्मार्ट ड्राइविंग साथी</string>
+
+    <!-- 5-Tab Bottom Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_platforms">ऐप्स</string>
+    <string name="nav_history">हिस्ट्री</string>
+    <string name="nav_earnings">कमाई</string>
+    <string name="nav_profile">प्रोफाइल</string>
+
+    <!-- Onboarding: Welcome & Language -->
+    <string name="welcome_subtitle">अपने सभी ड्राइविंग और डिलीवरी ऐप्स मैनेज करें, अच्छी राइड ऑटो-एक्सेप्ट करें और अपनी कमाई एक जगह देखें।</string>
+    <string name="get_started_button">शुरू करें</string>
+    <string name="already_have_account">पहले से अकाउंट है? लॉगिन करें</string>
+    <string name="choose_language_title">अपनी भाषा चुनें</string>
+    <string name="choose_language_subtitle">RidePilot के लिए अपनी पसंदीदा भाषा चुनें। आप इसे बाद में प्रोफाइल में बदल सकते हैं।</string>
+    <string name="continue_button">आगे बढ़ें</string>
+
+    <!-- Onboarding: Auth & Profile -->
+    <string name="login_welcome_title">RidePilot में साइन इन करें</string>
+    <string name="login_welcome_subtitle">अपना मोबाइल नंबर वेरिफाई करें और सब्सक्रिप्शन व डेटा सुरक्षित रखने के लिए Gmail लिंक करें।</string>
+    <string name="mobile_number_label">मोबाइल नंबर (+91)</string>
+    <string name="mobile_number_hint">10 अंकों का मोबाइल नंबर लिखें</string>
+    <string name="send_otp_button">वेरिफिकेशन कोड भेजें</string>
+    <string name="otp_label">6 अंकों का वेरिफिकेशन कोड</string>
+    <string name="dev_otp_notice">डेवलपमेंट मोड कोड: %1$s</string>
+    <string name="resend_otp_wait">%1$ds में दोबारा भेजें</string>
+    <string name="resend_otp_ready">कोड दोबारा भेजें</string>
+    <string name="verify_otp_button">नंबर वेरिफाई करें</string>
+    <string name="change_number">नंबर बदलें</string>
+    <string name="link_gmail_title">अपना Gmail अकाउंट चुनें</string>
+    <string name="link_gmail_subtitle">ताकि आपका सब्सक्रिप्शन प्लान और कमाई का डेटा सुरक्षित रहे।</string>
+    <string name="choose_gmail_button">फोन से Gmail चुनें</string>
+    <string name="or_enter_gmail">या Gmail ईमेल लिखें</string>
+    <string name="gmail_label">Gmail ईमेल</string>
+    <string name="invalid_phone_error">सही 10 अंकों का भारतीय मोबाइल नंबर डालें।</string>
+    <string name="invalid_otp_error">सही 6 अंकों का कोड डालें।</string>
+    <string name="invalid_gmail_error">कृपया सही Gmail अकाउंट चुनें या लिखें।</string>
+    <string name="profile_setup_title">ड्राइवर प्रोफाइल बनाएं</string>
+    <string name="profile_setup_subtitle">आप क्या चलाते या डिलीवर करते हैं चुनें, ताकि सही ऐप्स सेट हो सकें।</string>
+    <string name="complete_setup_button">सेव करें और डैशबोर्ड खोलें</string>
+
+    <!-- Working Categories -->
+    <string name="cat_cab">कैब</string>
+    <string name="cat_auto">ऑटो</string>
+    <string name="cat_bike_taxi">बाइक टैक्सी</string>
+    <string name="cat_food">फूड डिलीवरी</string>
+    <string name="cat_grocery">ग्रॉसरी / क्विक कॉमर्स</string>
+    <string name="cat_parcel">पार्सल / लॉजिस्टिक्स</string>
+
+    <!-- Services & Notifications -->
+    <string name="notification_listener_label">RidePilot राइड अलर्ट रीडर</string>
+    <string name="accessibility_service_label">RidePilot स्मार्ट ऑटोमेशन</string>
+    <string name="accessibility_service_description">Uber, Ola, Rapido, Zomato, Swiggy, Zepto, Blinkit, Instamart, Flipkart Minutes और Porter ऐप के राइड कार्ड पढ़कर अच्छी राइड ऑटो-एक्सेप्ट करता है।</string>
+    <string name="notification_online_title">RidePilot ऑटोमेशन चालू है</string>
+    <string name="notification_online_body">आज: ₹%1$d • %2$d ऑटो-एक्सेप्ट</string>
+    <string name="good_ride_match">राइड ऑटो-एक्सेप्ट हुई</string>
+
+    <!-- Home Dashboard -->
+    <string name="greeting_driver">नमस्ते, %1$s</string>
+    <string name="greeting_default">नमस्ते, पार्टनर</string>
+    <string name="automation_status_label">ऑटोमेशन स्थिति</string>
+    <string name="state_active">चालू है</string>
+    <string name="state_ready">तैयार है</string>
+    <string name="state_paused">रुका हुआ</string>
+    <string name="state_permission_required">परमिशन ज़रूरी</string>
+    <string name="start_automation">ऑटोमेशन शुरू करें</string>
+    <string name="stop_automation">ऑटोमेशन रोकें</string>
+    <string name="go_offline">ऑफलाइन जाएं</string>
+    <string name="status_online">आप Online हैं</string>
+    <string name="status_offline">आप Offline हैं</string>
+    <string name="supported_platforms">सपोर्टेड ऐप्स</string>
+    <string name="active_platforms_count">%1$d ऐप्स चालू</string>
+    <string name="todays_overview">वेरिफाइड कमाई</string>
+    <string name="todays_earnings">आज की कमाई</string>
+    <string name="accepted_rides_label">एक्सेप्ट राइड्स</string>
+    <string name="avg_per_ride">औसत / राइड</string>
+    <string name="active_hours">काम के घंटे</string>
+    <string name="weekly_earnings_label">इस सप्ताह: ₹%1$s</string>
+    <string name="monthly_earnings_label">इस महीने: ₹%1$s</string>
+    <string name="quick_actions">त्वरित विकल्प</string>
+    <string name="manage_filters">फ़िल्टर</string>
+    <string name="quick_language">भाषा</string>
+    <string name="quick_theme_light">लाइट</string>
+    <string name="quick_theme_dark">डार्क</string>
+    <string name="quick_mode">मोड</string>
+    <string name="choose_filter_profile">फ़िल्टर मोड चुनें</string>
+    <string name="activated_status">एक्टिवेटेड</string>
+    <string name="not_activated_status">सेटअप बाकी</string>
+    <string name="activate_now_button">एक्टिवेट करें</string>
+    <string name="select_platforms_subtitle">ऐप्स चालू या बंद करने के लिए स्लाइड करें</string>
+    <string name="manage_platforms">ऐप्स</string>
+    <string name="view_history">हिस्ट्री</string>
+    <string name="view_earnings">कमाई</string>
+    <string name="automation_assistant">ऑटोमेशन इंजन</string>
+    <string name="ridepilot_assistant">RidePilot स्मार्ट फ़िल्टर</string>
+    <string name="assistant_not_configured">ऑटो-एक्सेप्ट शुरू करने के लिए Accessibility या Notification एक्सेस चालू करें।</string>
+    <string name="assistant_ready_summary">ऑटो-एक्सेप्ट चालू • कम से कम ₹%1$d • ₹%2$d/km</string>
+    <string name="assistant_paused_summary">सेटअप पूरा • शुरू करने के लिए ऑटोमेशन स्टार्ट दबाएं</string>
+    <string name="configure_assistant">फ़िल्टर नियम</string>
+    <string name="setup_permissions">सेटअप चालू करें</string>
+    <string name="enabled_platforms_title">आपके ऐप्स</string>
+
+    <!-- Platforms Screen -->
+    <string name="platforms_title">वर्किंग ऐप्स</string>
+    <string name="platforms_subtitle">जिन ऐप्स पर आप काम करते हैं उन्हें चालू करें। हर ऐप अलग से फ़िल्टर इंजन से जुड़ता है।</string>
+    <string name="platform_active">चालू</string>
+    <string name="platform_disabled">बंद</string>
+    <string name="platform_monitoring">निगरानी में</string>
+    <string name="capability_auto_accept">ऑटो-एक्सेप्ट और फ़िल्टर</string>
+    <string name="capability_alert_only">नोटिफिकेशन फ़िल्टर</string>
+    <string name="last_activity_label">आखिरी गतिविधि: %1$s</string>
+    <string name="no_activity_yet">अभी कोई गतिविधि नहीं</string>
+
+    <!-- History Screen (Automatic Only) -->
+    <string name="rides_history_title">राइड और ऑर्डर हिस्ट्री</string>
+    <string name="search_history_hint">ऐप, इलाका या नोट खोजें</string>
+    <string name="filter_all">सभी</string>
+    <string name="filter_accepted">एक्सेप्ट</string>
+    <string name="filter_completed">पूरी हुई</string>
+    <string name="filter_filtered">फ़िल्टर की गई</string>
+    <string name="no_rides_yet">अभी कोई राइड कैप्चर नहीं हुई है। ऑटोमेशन शुरू करें ताकि एक्सेप्ट की गई राइड्स अपने आप जुड़ जाएं।</string>
+    <string name="status_completed">पूरी हुई</string>
+    <string name="status_accepted_auto">ऑटो-एक्सेप्ट</string>
+    <string name="status_cancelled">कैंसिल</string>
+    <string name="status_rejected_filter">फ़िल्टर से बाहर</string>
+    <string name="status_expired">समय समाप्त</string>
+    <string name="status_unknown">अज्ञात</string>
+    <string name="verified_capture_badge">वेरिफाइड कैप्चर</string>
+    <string name="simulated_badge">सिम्युलेटर</string>
+
+    <!-- Earnings Screen (Verified Only) -->
+    <string name="earnings_analytics_title">कमाई और विश्लेषण</string>
+    <string name="range_today">आज</string>
+    <string name="range_7_days">7 दिन</string>
+    <string name="range_30_days">30 दिन</string>
+    <string name="gross_earnings">वेरिफाइड कमाई</string>
+    <string name="total_distance_label">कुल दूरी</string>
+    <string name="earnings_chart_title">दैनिक कमाई ग्राफ</string>
+    <string name="platform_breakdown">ऐप के अनुसार कमाई</string>
+
+    <!-- Filter Profiles & Assistant Config -->
+    <string name="assistant_config_title">स्मार्ट फ़िल्टर इंजन</string>
+    <string name="filter_profiles_title">फ़िल्टर प्रोफाइल</string>
+    <string name="profile_normal">नॉर्मल</string>
+    <string name="profile_high">हाई कमाई</string>
+    <string name="profile_lite">लाइट</string>
+    <string name="enable_assistant_toggle">RidePilot ऑटोमेशन चालू करें</string>
+    <string name="auto_log_notifications_toggle">राइड नोटिफिकेशन कैप्चर करें</string>
+    <string name="accessibility_assist_toggle">स्क्रीन कार्ड रीडर (Accessibility)</string>
+    <string name="auto_accept_toggle">अच्छी राइड ऑटो-एक्सेप्ट करें</string>
+    <string name="alert_good_ride_toggle">ऑटो-एक्सेप्ट होने पर अलर्ट दें</string>
+    <string name="min_fare_label">न्यूनतम किराया (₹)</string>
+    <string name="min_rate_km_label">न्यूनतम रेट (₹/km)</string>
+    <string name="max_pickup_km_label">अधिकतम पिकअप दूरी (km)</string>
+    <string name="max_trip_km_label">अधिकतम ट्रिप दूरी (km)</string>
+    <string name="save_rules">फ़िल्टर नियम सेव करें</string>
+    <string name="test_filter_title">फ़िल्टर टेस्ट करें (सिम्युलेटर)</string>
+    <string name="select_platform">ऐप चुनें</string>
+    <string name="test_offer_hint">उदा. New Uber trip ₹185 • 7.2 km • Pickup 1.1 km</string>
+    <string name="run_test_button">नियम जांचें</string>
+    <string name="simulate_auto_accept_button">टेस्ट और ऑटो-लॉग</string>
+
+    <!-- Profile, Subscription & Sync -->
+    <string name="profile_settings_title">अकाउंट और प्रोफाइल</string>
+    <string name="driver_name_label">पूरा नाम</string>
+    <string name="driver_city_label">शहर</string>
+    <string name="select_state_button">राज्य चुनें</string>
+    <string name="select_city_button">शहर चुनें</string>
+    <string name="search_state_hint">राज्य खोजें</string>
+    <string name="search_city_hint">शहर खोजें</string>
+    <string name="select_state_first">कृपया पहले अपना राज्य चुनें।</string>
+    <string name="profile_validation_error">नाम लिखें, राज्य व शहर चुनें और कम से कम एक वाहन प्रकार चुनें।</string>
+    <string name="working_categories_label">काम के प्रकार</string>
+    <string name="save_profile">प्रोफाइल सेव करें</string>
+    <string name="language_label">ऐप की भाषा</string>
+    <string name="theme_label">स्क्रीन मोड</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="account_subscription_title">सब्सक्रिप्शन और अकाउंट</string>
+    <string name="plan_none">कोई सक्रिय प्लान नहीं</string>
+    <string name="plan_24h">24 घंटे का पास • ₹29</string>
+    <string name="plan_weekly">साप्ताहिक पास (7 दिन) • ₹99</string>
+    <string name="plan_monthly">मासिक पास (30 दिन) • ₹299</string>
+    <string name="paywall_title">RidePilot पास एक्टिवेट करें</string>
+    <string name="paywall_subtitle">ऐप में जाने और राइड ऑटो-एक्सेप्ट शुरू करने के लिए सक्रिय सब्सक्रिप्शन ज़रूरी है।</string>
+    <string name="proceed_button">आगे बढ़ें (Proceed)</string>
+    <string name="checkout_title">UPI पेमेंट चेकआउट</string>
+    <string name="selected_plan_label">चुना गया प्लान</string>
+    <string name="paying_with_account">लिंक्ड अकाउंट</string>
+    <string name="choose_upi_app_label">अपने फोन के UPI ऐप से पेमेंट करें</string>
+    <string name="no_upi_apps_found">इस फोन पर कोई UPI ऐप नहीं मिला। आप नीचे सैंडबॉक्स टेस्ट वेरिफिकेशन कर सकते हैं।</string>
+    <string name="pay_amount_button">₹%1$d पे करें</string>
+    <string name="verifying_payment">सर्वर पर पेमेंट वेरिफाई हो रहा है…</string>
+    <string name="verify_payment_button">पेमेंट हो गया — वेरिफाई करें</string>
+    <string name="dev_simulate_pay_button">टेस्ट पेमेंट पूरा करें (Sandbox)</string>
+    <string name="show_qr_code">QR कोड दिखाएं</string>
+    <string name="hide_qr_code">QR कोड छुपाएं</string>
+    <string name="scan_qr_subtitle">दूसरे फोन के किसी भी UPI ऐप से ₹%1$d स्कैन कर के पे करें</string>
+    <string name="utr_input_label">12 अंकों का UPI Ref / UTR नंबर</string>
+    <string name="utr_invalid_error">पेमेंट रसीद से सही 12 अंकों का UPI Ref / UTR नंबर डालें।</string>
+    <string name="days_remaining_label">%1$d दिन बाकी हैं</string>
+    <string name="hours_remaining_label">%1$d घंटे बाकी हैं</string>
+    <string name="minutes_remaining_label">%1$d मिनट बाकी हैं</string>
+    <string name="active_plan_note">आपका सब्सक्रिप्शन सक्रिय है। यह प्लान खत्म होने के बाद ही नया प्लान लिया जा सकता है।</string>
+    <string name="change_phone_button">नंबर बदलें</string>
+    <string name="change_gmail_button">Gmail बदलें</string>
+    <string name="dual_otp_phone_title">मोबाइल नंबर बदलें (2 OTP)</string>
+    <string name="dual_otp_email_title">Gmail बदलें (2 OTP)</string>
+    <string name="new_phone_label">नया मोबाइल नंबर (+91)</string>
+    <string name="new_gmail_label">नया Gmail ईमेल</string>
+    <string name="send_both_otps">पुराने और नए दोनों पर OTP भेजें</string>
+    <string name="old_otp_label">वर्तमान %1$s पर आया OTP</string>
+    <string name="new_otp_label">नए %1$s पर आया OTP</string>
+    <string name="confirm_change_button">दोनों वेरिफाई करें और बदलें</string>
+    <string name="subscription_expires_label">वैधता: %1$s</string>
+    <string name="upgrade_upi_button">रिन्यू / अपग्रेड</string>
+    <string name="linked_mobile_label">मोबाइल: +91 %1$s</string>
+    <string name="linked_gmail_label">Gmail: %1$s</string>
+    <string name="logout_button">साइन आउट</string>
+    <string name="postgres_sync_title">PostgreSQL बैकएंड सिंक</string>
+    <string name="postgres_sync_subtitle">राइड डेटा पहले ऑफलाइन सेव होता है और नेटवर्क मिलने पर PostgreSQL पर सिंक होता है।</string>
+    <string name="postgres_url_label">बैकएंड API URL (HTTPS)</string>
+    <string name="sync_now">अभी सिंक करें</string>
+    <string name="pending_sync_count">%1$d रिकॉर्ड सिंक के लिए बाकी</string>
+
+    <!-- Permissions Setup -->
+    <string name="permissions_title">RidePilot एक्टिवेट करें</string>
+    <string name="perm_notifications_title">1. RidePilot नोटिफिकेशन</string>
+    <string name="perm_notifications_desc">Online स्टेटस बार और ऑटो-एक्सेप्ट अलर्ट दिखाने के लिए ज़रूरी।</string>
+    <string name="perm_notif_access_title">2. नोटिफिकेशन एक्सेस</string>
+    <string name="perm_notif_access_desc">Uber, Ola, Rapido, Zomato, Swiggy, Zepto, Blinkit, Instamart, Flipkart Minutes और Porter के राइड अलर्ट पढ़ने के लिए।</string>
+    <string name="perm_accessibility_title">3. Accessibility सेवा</string>
+    <string name="perm_accessibility_desc">पार्टनर ऐप के ऑफर कार्ड पढ़कर आपके नियमों के अनुसार ऑटो-एक्सेप्ट करने के लिए।</string>
+    <string name="perm_battery_title">4. बैटरी छूट (Realme / ColorOS)</string>
+    <string name="perm_battery_desc">ताकि Realme फोन बैकग्राउंड में RidePilot को बंद न करे।</string>
+    <string name="perm_overlay_title">5. अन्य ऐप्स के ऊपर दिखाएं (वैकल्पिक)</string>
+    <string name="perm_overlay_desc">अन्य ऐप्स के ऊपर छोटा स्टेटस दिखाने के लिए।</string>
+    <string name="perm_granted">चालू है</string>
+    <string name="perm_required">सेटअप बाकी</string>
+    <string name="open_settings">सेटिंग्स खोलें</string>
+    <string name="realme_restricted_title">Realme / Android 13+ Restricted Settings</string>
+    <string name="realme_restricted_body">अगर APK इंस्टॉल करने के बाद Accessibility या Notification Access बंद दिखे: Open App Info दबाएं -> ऊपर दाएं 3 डॉट्स -> Allow restricted settings चालू करें।</string>
+    <string name="open_app_info">App Info खोलें</string>
+    <string name="back">वापस</string>
+
+    <!-- App Notifications Center -->
+    <string name="notifications_inbox_title">नोटिफिकेशन और अपडेट्स</string>
+    <string name="mark_all_read">सभी पढ़ा हुआ मार्क करें</string>
+    <string name="notif_badge_update">अपडेट</string>
+    <string name="notif_badge_feature">नया फ़ीचर</string>
+    <string name="notif_badge_offer">ऑफर</string>
+    <string name="notif_badge_system">सेटअप</string>
+    <string name="notif_setup_title">फोन परमिशन सेटअप पूरा करें</string>
+    <string name="notif_setup_msg">Accessibility, Notification Access या बैटरी सेटिंग बंद है। ऑटो-एक्सेप्ट चालू करने के लिए एक्टिवेट करें दबाएं।</string>
+    <string name="notif_area_title">नया: इलाका (Area) आधारित स्मार्ट फ़िल्टर</string>
+    <string name="notif_area_msg">फ़िल्टर में Ambernath, Ulhasnagar या Kalyan जैसे इलाके जोड़ें ताकि RidePilot सिर्फ आपके रूट की राइड एक्सेप्ट करे।</string>
+    <string name="notif_auto_title">ऑटो-एक्सेप्ट और कमाई सिंक तैयार</string>
+    <string name="notif_auto_msg">सभी जुड़े ऐप्स के लिए टैप बटन और स्वाइप-टू-एक्सेप्ट दोनों सपोर्टेड हैं।</string>
+    <string name="notif_offer_title">महाराष्ट्र ड्राइवर Pro लॉन्च</string>
+    <string name="notif_offer_msg">कैब, ऑटो और डिलीवरी ऐप्स के साथ 14-दिन के फ्री ट्रायल का लाभ उठाएं।</string>
+
+    <!-- Platform Descriptions -->
+    <string name="platform_desc_uber">कैब, ऑटो और बाइक राइड ऐप जिसमें किराया, पिकअप दूरी और ड्रॉप लोकेशन दिखती है।</string>
+    <string name="platform_desc_ola">शहर के अंदर कैब और ऑटो राइड्स, एयरपोर्ट ड्रॉप और आउटस्टेशन ट्रिप्स के लिए लोकप्रिय ऐप।</string>
+    <string name="platform_desc_rapido">कम और मध्यम दूरी की शहर राइड्स के लिए तेज़ बाइक टैक्सी, ऑटो और कैब कैप्टन ऐप।</string>
+    <string name="platform_desc_zomato">पीक-आवर बोनस और रेस्टोरेंट ऑर्डर्स वाला प्रमुख फूड डिलीवरी प्लेटफॉर्म।</string>
+    <string name="platform_desc_swiggy">बैच ऑर्डर और बारिश/पीक इंसेंटिव देने वाला प्रमुख फूड डिलीवरी ऐप।</string>
+    <string name="platform_desc_zepto">लोकल डार्क स्टोर से 10-मिनट किराना डिलीवरी ऐप, जिसमें पिकअप दूरी कम होती है।</string>
+    <string name="platform_desc_blinkit">शहर के हब से तेज़ किराना और रोज़मर्रा के सामान की डिलीवरी का प्लेटफॉर्म।</string>
+    <string name="platform_desc_instamart">Swiggy की तेज़ ग्रॉसरी और घर के सामान की डिलीवरी सेवा।</string>
+    <string name="platform_desc_flipkart_minutes">Flipkart की तेज़ किराना, इलेक्ट्रॉनिक्स और ज़रूरी सामान की डिलीवरी सेवा।</string>
+    <string name="platform_desc_porter">2-व्हीलर, 3-व्हीलर और मिनी-ट्रक से पार्सल व सामान की डिलीवरी के लिए।</string>
+    <string name="platform_desc_other">नोटिफिकेशन अलर्ट से ट्रैक होने वाले अन्य क्षेत्रीय राइड या डिलीवरी ऐप्स।</string>
+
+    <!-- Preferred Area Filtering -->
+    <string name="preferred_areas_title">पसंदीदा इलाके / ज़ोन (वैकल्पिक)</string>
+    <string name="preferred_areas_subtitle">Ambernath, Ulhasnagar या Kalyan जैसे इलाके जोड़ें। जोड़ने पर RidePilot इन्हीं इलाकों के ऑर्डर एक्सेप्ट करेगा।</string>
+    <string name="preferred_area_hint">इलाके का नाम लिखें (उदा. Ambernath)</string>
+    <string name="add_area_button">जोड़ें</string>
+    <string name="all_areas_active_note">कोई इलाका सीमा नहीं — सभी इलाकों की राइड्स एक्सेप्ट होंगी।</string>
+    <string name="quick_areas_label">जल्दी जोड़ें:</string>
+
+    <!-- Profile Hero Stats -->
+    <string name="verified_rides_stat">कुल राइड्स</string>
+    <string name="active_apps_stat">चालू ऐप्स</string>
+    <string name="tap_to_edit_profile">प्रोफाइल बदलने के लिए टैप करें</string>
+    <string name="edit_profile_title">ड्राइवर प्रोफाइल बदलें</string>
+
+    <!-- Setup Required & Voice Alerts -->
+    <string name="complete_setup_first_banner">ऑटोमेशन शुरू करने से पहले नीचे दी गई सभी ज़रूरी परमिशन सेटअप पूरा करें।</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="voice_ride_accepted_fare">RidePilot ने %1$d रुपये की राइड एक्सेप्ट कर ली है।</string>
+    <string name="voice_ride_accepted_generic">RidePilot ने राइड एक्सेप्ट कर ली है।</string>
+    <string name="filter_rules_section_title">किराया और दूरी के नियम</string>
+    <string name="edit_button">बदलें</string>
+    <string name="touch_lab_button">टच टेस्ट लैब</string>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <item name="btn_accept" type="id" />
+    <item name="btn_decline" type="id" />
+    <item name="swipe_accept" type="id" />
+    <item name="accept_slider" type="id" />
+</resources>

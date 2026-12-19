@@ -1,0 +1,7 @@
+com.ridepilot.simulator
+id accept_slider
+id btn_accept
+id btn_decline
+id swipe_accept
+string app_name
+style Theme_RideSimulator

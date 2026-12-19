@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagReportViewIds|flagRetrieveInteractiveWindows|flagIncludeNotImportantViews"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="0"
+    android:packageNames="com.ubercab.driver,com.olacabs.oladriver,com.ola.driver,com.olacabs.olastars,com.olacabs.freedom,com.olacabs.driver,com.rapido.rider,com.rapido.captain,com.zomato.delivery,in.swiggy.deliveryapp,in.swiggy.partner,com.zepto.rider,com.zeptodelivery,com.zeptonow.rider,com.grofers.delivery,com.blinkit.delivery,com.grofers.rider,in.swiggy.instamart.partner,in.swiggy.instamart.rider,com.flipkart.minutes.partner,com.flipkart.delivery,com.flipkart.partner,com.theporter.android.driverapp"
+    android:settingsActivity="com.ridepilot.app.MainActivity" />

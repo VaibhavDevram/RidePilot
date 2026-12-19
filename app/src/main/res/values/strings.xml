@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RidePilot</string>
+    <string name="app_tagline">Your Smarter Driving Companion</string>
+
+    <!-- 5-Tab Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_platforms">Platforms</string>
+    <string name="nav_history">History</string>
+    <string name="nav_earnings">Earnings</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Onboarding: Welcome & Language -->
+    <string name="welcome_subtitle">Manage your working platforms, auto-accept profitable opportunities and track your verified earnings in one place.</string>
+    <string name="get_started_button">Get Started</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="choose_language_title">Choose Your Language</string>
+    <string name="choose_language_subtitle">Select your preferred language for RidePilot. You can change this anytime in Profile.</string>
+    <string name="continue_button">Continue</string>
+
+    <!-- Onboarding: Auth & Profile -->
+    <string name="login_welcome_title">Sign in to RidePilot</string>
+    <string name="login_welcome_subtitle">Verify your mobile number and link Gmail to preserve your subscription and ride history.</string>
+    <string name="mobile_number_label">Mobile Number (+91)</string>
+    <string name="mobile_number_hint">Enter 10-digit mobile number</string>
+    <string name="send_otp_button">Send Verification Code</string>
+    <string name="otp_label">6-Digit Verification Code</string>
+    <string name="dev_otp_notice">Development mode code: %1$s</string>
+    <string name="resend_otp_wait">Resend code in %1$ds</string>
+    <string name="resend_otp_ready">Resend Code</string>
+    <string name="verify_otp_button">Verify Number</string>
+    <string name="change_number">Change Number</string>
+    <string name="link_gmail_title">Link Your Gmail Account</string>
+    <string name="link_gmail_subtitle">Keeps your subscription plan and driving analytics safely linked to your account.</string>
+    <string name="choose_gmail_button">Choose Gmail from Device</string>
+    <string name="or_enter_gmail">Or enter Gmail address</string>
+    <string name="gmail_label">Gmail Address</string>
+    <string name="invalid_phone_error">Enter a valid 10-digit Indian mobile number.</string>
+    <string name="invalid_otp_error">Enter the 6-digit verification code.</string>
+    <string name="invalid_gmail_error">Please choose or enter a valid Gmail address.</string>
+    <string name="profile_setup_title">Set Up Driver Profile</string>
+    <string name="profile_setup_subtitle">Tell us what you drive or deliver so RidePilot sets up the right platforms.</string>
+    <string name="complete_setup_button">Finish &amp; Open Dashboard</string>
+
+    <!-- Working Categories -->
+    <string name="cat_cab">Cab</string>
+    <string name="cat_auto">Auto</string>
+    <string name="cat_bike_taxi">Bike Taxi</string>
+    <string name="cat_food">Food Delivery</string>
+    <string name="cat_grocery">Grocery / Quick-Commerce</string>
+    <string name="cat_parcel">Parcel / Logistics</string>
+
+    <!-- Services & Notifications -->
+    <string name="notification_listener_label">RidePilot Ride Alert Reader</string>
+    <string name="accessibility_service_label">RidePilot Smart Automation</string>
+    <string name="accessibility_service_description">Reads visible offer cards on enabled driver and delivery apps (Uber, Ola, Rapido, Zomato, Swiggy, Zepto, Blinkit, Instamart, Flipkart Minutes, Porter) to apply your filter rules and auto-accept matching rides.</string>
+    <string name="notification_online_title">RidePilot Automation Active</string>
+    <string name="notification_online_body">Today: ₹%1$d • %2$d auto-accepted</string>
+    <string name="good_ride_match">Auto-Accepted Match</string>
+
+    <!-- Home Dashboard -->
+    <string name="greeting_driver">Hello, %1$s</string>
+    <string name="greeting_default">Hello, Partner</string>
+    <string name="automation_status_label">AUTOMATION STATUS</string>
+    <string name="state_active">Active</string>
+    <string name="state_ready">Ready</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_permission_required">Permission Required</string>
+    <string name="start_automation">Start Automation</string>
+    <string name="stop_automation">Stop Automation</string>
+    <string name="go_offline">Go Offline</string>
+    <string name="status_online">You\'re Online</string>
+    <string name="status_offline">You\'re Offline</string>
+    <string name="supported_platforms">Supported Platforms</string>
+    <string name="active_platforms_count">%1$d platforms enabled</string>
+    <string name="todays_overview">Verified Earnings</string>
+    <string name="todays_earnings">Today\'s Earnings</string>
+    <string name="accepted_rides_label">Accepted Rides</string>
+    <string name="avg_per_ride">Avg / Ride</string>
+    <string name="active_hours">Active Hours</string>
+    <string name="weekly_earnings_label">This Week: ₹%1$s</string>
+    <string name="monthly_earnings_label">This Month: ₹%1$s</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="manage_filters">Filters</string>
+    <string name="quick_language">Language</string>
+    <string name="quick_theme_light">Light</string>
+    <string name="quick_theme_dark">Dark</string>
+    <string name="quick_mode">Mode</string>
+    <string name="choose_filter_profile">Choose Filter Mode</string>
+    <string name="activated_status">Activated</string>
+    <string name="not_activated_status">Not Activated</string>
+    <string name="activate_now_button">Activate</string>
+    <string name="select_platforms_subtitle">Slide to enable or disable apps</string>
+    <string name="manage_platforms">Platforms</string>
+    <string name="view_history">History</string>
+    <string name="view_earnings">Earnings</string>
+    <string name="automation_assistant">Automation Engine</string>
+    <string name="ridepilot_assistant">RidePilot Smart Filter</string>
+    <string name="assistant_not_configured">Enable Accessibility or Notification Access to start auto-accepting rides.</string>
+    <string name="assistant_ready_summary">Auto-Accept ON • Min ₹%1$d • Min ₹%2$d/km</string>
+    <string name="assistant_paused_summary">Configured • Tap Start Automation when ready</string>
+    <string name="configure_assistant">Filter Rules</string>
+    <string name="setup_permissions">Activate Setup</string>
+    <string name="enabled_platforms_title">Your Platforms</string>
+
+    <!-- Platforms Screen -->
+    <string name="platforms_title">Working Platforms</string>
+    <string name="platforms_subtitle">Enable the apps you work on. Each platform connects independently to RidePilot\'s filter engine.</string>
+    <string name="platform_active">Enabled</string>
+    <string name="platform_disabled">Disabled</string>
+    <string name="platform_monitoring">Monitoring</string>
+    <string name="capability_auto_accept">Auto-Accept &amp; Filter</string>
+    <string name="capability_alert_only">Notification Filter</string>
+    <string name="last_activity_label">Last activity: %1$s</string>
+    <string name="no_activity_yet">No activity captured yet</string>
+
+    <!-- History Screen (Automatic Only) -->
+    <string name="rides_history_title">Ride &amp; Order History</string>
+    <string name="search_history_hint">Search platform, area or note</string>
+    <string name="filter_all">All</string>
+    <string name="filter_accepted">Accepted</string>
+    <string name="filter_completed">Completed</string>
+    <string name="filter_filtered">Filtered Out</string>
+    <string name="no_rides_yet">No captured rides or orders yet. Start Automation to automatically log accepted rides and orders.</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_accepted_auto">Auto-Accepted</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_rejected_filter">Filtered Out</string>
+    <string name="status_expired">Expired</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="verified_capture_badge">Verified Capture</string>
+    <string name="simulated_badge">Simulator</string>
+
+    <!-- Earnings Screen (Verified Only) -->
+    <string name="earnings_analytics_title">Earnings &amp; Analytics</string>
+    <string name="range_today">Today</string>
+    <string name="range_7_days">7 Days</string>
+    <string name="range_30_days">30 Days</string>
+    <string name="gross_earnings">Verified Earnings</string>
+    <string name="total_distance_label">Total Distance</string>
+    <string name="earnings_chart_title">Daily Earnings Trend</string>
+    <string name="platform_breakdown">Platform-Wise Earnings</string>
+
+    <!-- Filter Profiles & Assistant Config -->
+    <string name="assistant_config_title">Smart Filtering Engine</string>
+    <string name="filter_profiles_title">Filter Profiles</string>
+    <string name="profile_normal">Normal</string>
+    <string name="profile_high">High</string>
+    <string name="profile_lite">Lite</string>
+    <string name="enable_assistant_toggle">Enable RidePilot Automation</string>
+    <string name="auto_log_notifications_toggle">Capture Ride Notifications</string>
+    <string name="accessibility_assist_toggle">Accessibility Screen Reader</string>
+    <string name="auto_accept_toggle">Auto-Accept Matching Rides</string>
+    <string name="alert_good_ride_toggle">Vibrate &amp; Notify on Auto-Accept</string>
+    <string name="min_fare_label">Minimum Fare (₹)</string>
+    <string name="min_rate_km_label">Minimum Rate (₹/km)</string>
+    <string name="max_pickup_km_label">Max Pickup Distance (km)</string>
+    <string name="max_trip_km_label">Max Trip Distance (km)</string>
+    <string name="save_rules">Save Filter Rules</string>
+    <string name="test_filter_title">Test Filter Engine (Simulator)</string>
+    <string name="select_platform">Select Platform</string>
+    <string name="test_offer_hint">e.g. New Uber trip ₹185 • 7.2 km • Pickup 1.1 km</string>
+    <string name="run_test_button">Evaluate Rule</string>
+    <string name="simulate_auto_accept_button">Test &amp; Auto-Log</string>
+
+    <!-- Profile, Subscription & Sync -->
+    <string name="profile_settings_title">Account &amp; Profile</string>
+    <string name="driver_name_label">Full Name</string>
+    <string name="driver_city_label">City</string>
+    <string name="select_state_button">Select State</string>
+    <string name="select_city_button">Select City</string>
+    <string name="search_state_hint">Search Indian state or UT</string>
+    <string name="search_city_hint">Search city</string>
+    <string name="select_state_first">Please select your state first.</string>
+    <string name="profile_validation_error">Enter your name, select state &amp; city, and choose at least one vehicle type.</string>
+    <string name="working_categories_label">Working Categories</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="language_label">App Language</string>
+    <string name="theme_label">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="account_subscription_title">Subscription &amp; Account</string>
+    <string name="plan_none">No Active Plan</string>
+    <string name="plan_24h">24 Hours Pass • ₹29</string>
+    <string name="plan_weekly">Weekly Pass (7 Days) • ₹99</string>
+    <string name="plan_monthly">Monthly Pass (30 Days) • ₹299</string>
+    <string name="paywall_title">Activate Your RidePilot Pass</string>
+    <string name="paywall_subtitle">An active subscription is required to enter RidePilot and start auto-accepting rides.</string>
+    <string name="proceed_button">Proceed</string>
+    <string name="checkout_title">UPI Checkout</string>
+    <string name="selected_plan_label">Selected Plan</string>
+    <string name="paying_with_account">Linked Account</string>
+    <string name="choose_upi_app_label">Pay using UPI Apps on your device</string>
+    <string name="no_upi_apps_found">No UPI apps detected on this device. You can still test sandbox verification below.</string>
+    <string name="pay_amount_button">Pay ₹%1$d</string>
+    <string name="verifying_payment">Verifying payment with server…</string>
+    <string name="verify_payment_button">I Have Paid — Verify</string>
+    <string name="dev_simulate_pay_button">Complete Test Payment (Sandbox)</string>
+    <string name="show_qr_code">Show QR Code</string>
+    <string name="hide_qr_code">Hide QR Code</string>
+    <string name="scan_qr_subtitle">Scan with any UPI app on another phone to pay ₹%1$d</string>
+    <string name="utr_input_label">12-Digit UPI Ref / UTR Number</string>
+    <string name="utr_invalid_error">Enter the 12-digit UPI Ref / UTR number shown on your payment receipt.</string>
+    <string name="days_remaining_label">%1$d days remaining</string>
+    <string name="hours_remaining_label">%1$d hours remaining</string>
+    <string name="minutes_remaining_label">%1$d minutes remaining</string>
+    <string name="active_plan_note">Your subscription is active. You can purchase a new plan once this plan expires.</string>
+    <string name="change_phone_button">Change Number</string>
+    <string name="change_gmail_button">Change Gmail</string>
+    <string name="dual_otp_phone_title">Change Mobile Number (2-Step OTP)</string>
+    <string name="dual_otp_email_title">Change Linked Gmail (2-Step OTP)</string>
+    <string name="new_phone_label">New Mobile Number (+91)</string>
+    <string name="new_gmail_label">New Gmail Address</string>
+    <string name="send_both_otps">Send OTPs to Current &amp; New</string>
+    <string name="old_otp_label">OTP sent to Current %1$s</string>
+    <string name="new_otp_label">OTP sent to New %1$s</string>
+    <string name="confirm_change_button">Verify Both &amp; Update</string>
+    <string name="subscription_expires_label">Valid until: %1$s</string>
+    <string name="upgrade_upi_button">Renew / Upgrade</string>
+    <string name="linked_mobile_label">Mobile: +91 %1$s</string>
+    <string name="linked_gmail_label">Gmail: %1$s</string>
+    <string name="logout_button">Sign Out</string>
+    <string name="postgres_sync_title">PostgreSQL Backend Sync</string>
+    <string name="postgres_sync_subtitle">Rides are saved offline first and sync to your PostgreSQL backend when online.</string>
+    <string name="postgres_url_label">Backend API URL (HTTPS)</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="pending_sync_count">%1$d pending local records</string>
+
+    <!-- Permissions Setup -->
+    <string name="permissions_title">Activate RidePilot</string>
+    <string name="perm_notifications_title">1. RidePilot Notifications</string>
+    <string name="perm_notifications_desc">Shows your live Online status bar and auto-accept confirmation alerts.</string>
+    <string name="perm_notif_access_title">2. Notification Access</string>
+    <string name="perm_notif_access_desc">Captures incoming ride and delivery alerts from Uber, Ola, Rapido, Zomato, Swiggy, Zepto, Blinkit, Instamart, Flipkart Minutes &amp; Porter.</string>
+    <string name="perm_accessibility_title">3. Accessibility Service</string>
+    <string name="perm_accessibility_desc">Reads offer cards on supported partner apps and triggers authorized auto-accept when your rules match.</string>
+    <string name="perm_battery_title">4. Battery Unrestricted (Realme / ColorOS)</string>
+    <string name="perm_battery_desc">Keeps RidePilot running reliably in the background on Realme devices.</string>
+    <string name="perm_overlay_title">5. Display Over Other Apps (Optional)</string>
+    <string name="perm_overlay_desc">Allows compact floating status over partner apps.</string>
+    <string name="perm_granted">Active</string>
+    <string name="perm_required">Setup Needed</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="realme_restricted_title">Realme / Android 13+ Restricted Settings</string>
+    <string name="realme_restricted_body">If Accessibility or Notification Access is greyed out after installing the APK directly: tap Open App Info -> 3 dots (top-right) -> Allow restricted settings.</string>
+    <string name="open_app_info">Open App Info</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- App Notifications Center -->
+    <string name="notifications_inbox_title">Notifications &amp; Updates</string>
+    <string name="mark_all_read">Mark All Read</string>
+    <string name="notif_badge_update">UPDATE</string>
+    <string name="notif_badge_feature">FEATURE</string>
+    <string name="notif_badge_offer">OFFER</string>
+    <string name="notif_badge_system">SETUP</string>
+    <string name="notif_setup_title">Complete Device Permissions</string>
+    <string name="notif_setup_msg">Accessibility, Notification Access, or Battery setting is off. Tap Activate to enable auto-accept.</string>
+    <string name="notif_area_title">New: Area-Based Smart Filter</string>
+    <string name="notif_area_msg">Add preferred drop areas like Ambernath, Ulhasnagar, or Kalyan in Filters so RidePilot accepts trips along your route.</string>
+    <string name="notif_auto_title">Auto-Accept &amp; Earnings Sync Ready</string>
+    <string name="notif_auto_msg">Both tap-Accept buttons and Swipe-to-Accept sliders are supported across connected partner apps.</string>
+    <string name="notif_offer_title">Maharashtra Driver Pro Launch</string>
+    <string name="notif_offer_msg">Enjoy your 14-day free trial with multi-app filtering across cab, auto, and quick-commerce platforms.</string>
+
+    <!-- Platform Descriptions -->
+    <string name="platform_desc_uber">Global cab, auto &amp; moto ride-hailing app showing upfront trip fare, pickup distance &amp; drop zone.</string>
+    <string name="platform_desc_ola">Popular Indian cab &amp; auto partner platform for city rides, airport drops &amp; outstation trips.</string>
+    <string name="platform_desc_rapido">High-demand bike taxi, auto &amp; cab captain app ideal for short and medium city rides.</string>
+    <string name="platform_desc_zomato">Leading food delivery network with peak-hour surge payouts across restaurants and cloud kitchens.</string>
+    <string name="platform_desc_swiggy">Food and restaurant delivery partner platform offering batch orders and rain/peak incentives.</string>
+    <string name="platform_desc_zepto">10-minute quick-commerce grocery delivery from local dark stores with short pickup radii.</string>
+    <string name="platform_desc_blinkit">Fast local grocery and essentials delivery platform with high order density in city hubs.</string>
+    <string name="platform_desc_instamart">Swiggy\'s quick-commerce grocery delivery wing operating from neighborhood dark stores.</string>
+    <string name="platform_desc_flipkart_minutes">Flipkart\'s rapid grocery, electronics and daily essentials delivery service.</string>
+    <string name="platform_desc_porter">On-demand 2-wheeler, 3-wheeler &amp; mini-truck parcel logistics across commercial &amp; industrial zones.</string>
+    <string name="platform_desc_other">Custom or regional delivery and ride partner apps tracked via notification alerts.</string>
+
+    <!-- Preferred Area Filtering -->
+    <string name="preferred_areas_title">Preferred Areas / Zones (Optional)</string>
+    <string name="preferred_areas_subtitle">Add areas like Ambernath, Ulhasnagar, or Kalyan. When added, RidePilot accepts offers matching these areas.</string>
+    <string name="preferred_area_hint">Enter area name (e.g. Ambernath)</string>
+    <string name="add_area_button">Add</string>
+    <string name="all_areas_active_note">No area restriction — all matching areas accepted.</string>
+    <string name="quick_areas_label">Quick Add Areas:</string>
+
+    <!-- Profile Hero Stats -->
+    <string name="verified_rides_stat">Captured Rides</string>
+    <string name="active_apps_stat">Active Apps</string>
+    <string name="tap_to_edit_profile">Tap to edit profile</string>
+    <string name="edit_profile_title">Edit Driver Profile</string>
+
+    <!-- Setup Required & Voice Alerts -->
+    <string name="complete_setup_first_banner">Complete the setup process first by granting all required permissions below before starting automation.</string>
+    <string name="voice_ride_accepted_fare">RidePilot has accepted a ride for %1$d rupees.</string>
+    <string name="voice_ride_accepted_generic">RidePilot has accepted a ride.</string>
+    <string name="filter_rules_section_title">Ride &amp; Fare Rules</string>
+    <string name="edit_button">Edit</string>
+    <string name="touch_lab_button">Touch Interaction Lab</string>
+</resources>
